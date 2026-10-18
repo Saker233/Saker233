@@ -1,13 +1,67 @@
-<h1 align="center">Hi 👋, I'm Mohamed Saker</h1>
-<h3 align="center">A passionate Embedded Software Engineer from Egypt</h3>
+# Hi 👋, I'm Mohamed Saker
 
-- 🌱 I’m currently learning **Embedded Systems, Embedded Linux, Software Testing**
+### Go Backend Engineer | DevOps | Cloud-Native Technologies
 
-- 📫 How to reach me **mohamedsaker233@gmail.com**
+I'm a software engineer from Egypt focused on building backend services with **Go** and exploring the tools and practices behind reliable, scalable, and observable systems.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+I enjoy working across the backend and infrastructure stack — from API design and databases to containerization, orchestration, CI/CD, and monitoring.
+
+- 🔭 Building Go backend services and cloud-native applications
+- 🌱 Learning Kubernetes, distributed systems, and observability
+- ⚙️ Automating builds and deployments with CI/CD
+- 📊 Exploring monitoring, metrics, and system reliability
+- 📫 Reach me at **[mohamedsaker233@gmail.com](mailto:mohamedsaker233@gmail.com)**
+
+---
+
+### 🛠️ Languages & Technologies
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,postgres,redis" alt="Go, PostgreSQL, Redis" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+Go · Gin · REST APIs · SQLC · PostgreSQL · Redis · JWT
+
+**DevOps & Cloud-Native**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,aws,linux,bash,git" alt="Docker, Kubernetes, Jenkins, GitHub Actions, AWS, Linux, Bash, Git" />
+</p>
+
+Docker · Docker Compose · Kubernetes · kind · Linux · Bash · Git
+
+**CI/CD & Infrastructure**
+
+- Jenkins and GitHub Actions
+- Automated builds and container image pipelines
+- AWS: EC2, ECR, S3, RDS, IAM
+- Kubernetes deployments, Services, and Ingress
+
+**Monitoring & Observability**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus and Grafana" />
+</p>
+
+Prometheus · Grafana · Application instrumentation · Metrics · Dashboards
+
+---
+
+### 🌱 Currently Exploring
+
+- ☸️ Kubernetes networking, workload management, and orchestration
+- 📈 Observability and monitoring for Go applications
+- 📨 Asynchronous processing with RabbitMQ and Kafka
+- 🌐 Distributed systems, resilience, and scalability
+- 🔐 Authentication, authorization, and secure API design
+- 🚀 Production-ready deployment and automation workflows
+
+---
+
+### 🤝 Let's Connect
+
+Interested in Go backend engineering, DevOps, cloud-native technologies, and open-source collaboration.
+
+📧 [mohamedsaker233@gmail.com](mailto:mohamedsaker233@gmail.com)
