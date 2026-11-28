@@ -2,66 +2,85 @@
 
 ### Go Backend Engineer | DevOps | Cloud-Native Technologies
 
-I'm a software engineer from Egypt focused on building backend services with **Go** and exploring the tools and practices behind reliable, scalable, and observable systems.
+I'm a Software Engineer focused on **Go backend development, distributed systems, and cloud-native infrastructure**. I enjoy designing and building backend services, working with databases and messaging systems, and automating application deployment and infrastructure.
 
-I enjoy working across the backend and infrastructure stack — from API design and databases to containerization, orchestration, CI/CD, and monitoring.
+My interests span the entire software lifecycle — from backend architecture and API development to container orchestration, CI/CD, cloud infrastructure, and observability.
 
-- 🔭 Building Go backend services and cloud-native applications
-- 🌱 Learning Kubernetes, distributed systems, and observability
-- ⚙️ Automating builds and deployments with CI/CD
-- 📊 Exploring monitoring, metrics, and system reliability
+- 🔭 Building backend services and distributed applications with Go
+- ☸️ Working with Kubernetes, Helm, and GitOps workflows using Argo CD
+- ⚙️ Automating application builds and deployments with GitHub Actions and Jenkins
+- ☁️ Exploring AWS cloud services, serverless architectures, and Infrastructure as Code
+- 📊 Building observable systems using Prometheus, Grafana, and Loki
+- 🤝 Contributing to open-source projects and improving my engineering practices
 - 📫 Reach me at **[mohamedsaker233@gmail.com](mailto:mohamedsaker233@gmail.com)**
 
 ---
 
 ### 🛠️ Languages & Technologies
 
-**Backend Development**
+**Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,postgres,redis" alt="Go, PostgreSQL, Redis" />
+  <img src="https://skillicons.dev/icons?i=go,python,bash,cpp,java" alt="Go, Python, Bash, C++, Java" />
 </p>
 
-Go · Gin · REST APIs · SQLC · PostgreSQL · Redis · JWT
+Go · Python · Bash · C++ · Java · SQL
 
-**DevOps & Cloud-Native**
+**Backend Engineering**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,aws,linux,bash,git" alt="Docker, Kubernetes, Jenkins, GitHub Actions, AWS, Linux, Bash, Git" />
+  <img src="https://skillicons.dev/icons?i=gin,postgres,redis,mongodb,rabbitmq" alt="Gin, PostgreSQL, Redis, MongoDB, RabbitMQ" />
 </p>
 
-Docker · Docker Compose · Kubernetes · kind · Linux · Bash · Git
+Gin · REST APIs · Microservices · SQLC · PostgreSQL · Redis · MongoDB · RabbitMQ · JWT Authentication
 
-**CI/CD & Infrastructure**
+**DevOps & Cloud Infrastructure**
 
-- Jenkins and GitHub Actions
-- Automated builds and container image pipelines
-- AWS: EC2, ECR, S3, RDS, IAM
-- Kubernetes deployments, Services, and Ingress
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,helm,terraform,jenkins,githubactions,aws,linux" alt="Docker, Kubernetes, Helm, Terraform, Jenkins, GitHub Actions, AWS, Linux" />
+</p>
 
-**Monitoring & Observability**
+Docker · Docker Compose · Kubernetes · Helm · Argo CD · Terraform · GitHub Actions · Jenkins · Linux
+
+**AWS & Cloud Services**
+
+AWS Lambda · API Gateway · EC2 · ECR · S3 · RDS · DynamoDB · IAM
+
+**Observability & Monitoring**
 
 <p>
   <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus and Grafana" />
 </p>
 
-Prometheus · Grafana · Application instrumentation · Metrics · Dashboards
+Prometheus · Grafana · Loki · Metrics · Centralized Logging · Application Monitoring
+
+**Embedded Systems & Android Automotive**
+
+AOSP · Android Framework · AIDL · HAL/VHAL · Embedded Linux · CAN · UART
+
+---
+
+
+**Cloud & Observability**
+
+- [Serverless E-commerce](https://github.com/Saker233/serverless-ecommerce) — AWS serverless microservices architecture using Lambda, API Gateway, and DynamoDB.
+- [Go Observability](https://github.com/Saker233/go-observability) — Go application observability using Prometheus, Grafana, and Loki.
 
 ---
 
 ### 🌱 Currently Exploring
 
-- ☸️ Kubernetes networking, workload management, and orchestration
-- 📈 Observability and monitoring for Go applications
-- 📨 Asynchronous processing with RabbitMQ and Kafka
-- 🌐 Distributed systems, resilience, and scalability
-- 🔐 Authentication, authorization, and secure API design
-- 🚀 Production-ready deployment and automation workflows
+- ☸️ Advanced Kubernetes administration and workload management
+- 🚀 GitOps workflows and Kubernetes deployment automation
+- 🏗️ Infrastructure as Code and cloud architecture with Terraform
+- 🌐 Distributed systems, asynchronous processing, and resilience
+- 📈 Application observability and production monitoring
+- 🤖 AI-assisted development and agentic engineering workflows
 
 ---
 
 ### 🤝 Let's Connect
 
-Interested in Go backend engineering, DevOps, cloud-native technologies, and open-source collaboration.
+Interested in Go backend engineering, DevOps, cloud-native technologies, distributed systems, and open-source collaboration.
 
-📧 [mohamedsaker233@gmail.com](mailto:mohamedsaker233@gmail.com)
+📧 **[mohamedsaker233@gmail.com](mailto:mohamedsaker233@gmail.com)**
