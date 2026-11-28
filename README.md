@@ -54,10 +54,6 @@ AWS Lambda · API Gateway · EC2 · ECR · S3 · RDS · DynamoDB · IAM
 
 Prometheus · Grafana · Loki · Metrics · Centralized Logging · Application Monitoring
 
-**Embedded Systems & Android Automotive**
-
-AOSP · Android Framework · AIDL · HAL/VHAL · Embedded Linux · CAN · UART
-
 ---
 
 
